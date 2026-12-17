@@ -6,6 +6,17 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.2.0.0] — 2026-12-17
+
+### Changed
+
+- **Breaking:** `IDiagramSeriesRichRelationalModel` now exposes a `Color` property
+  (`IString`, a hex color such as `#RRGGBB`), inherited from `IDiagramSeries` and
+  `IDiagramSeriesRelationalModel`. Implementations must provide it.
+- Updated the `Pure.Diagram.Model.Abstractions` dependency to `0.1.0-preview.2.0.0`.
+- Updated the `Pure.Diagram.RelationalModel.Abstractions` dependency to
+  `0.1.0-preview.3.0.0`.
+
 ## [0.1.0-preview.1.1.0] — 2026-11-11
 
 ### Added
