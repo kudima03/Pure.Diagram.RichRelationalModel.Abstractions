@@ -16,7 +16,7 @@ Combined diagram domain-model and relational-model interfaces for the **Pure** e
 | Interface | Extends | Description |
 |---|---|---|
 | `IDiagramRichRelationalModel` | `IDiagram`, `IDiagramRelationalModel` | Diagram entity with title, description, type navigation, series collection, plus `Id` and `TypeId` FK columns |
-| `IDiagramSeriesRichRelationalModel` | `IDiagramSeries`, `IDiagramSeriesRelationalModel` | Diagram series entity with label, source, plus `Id` and `DiagramId` FK |
+| `IDiagramSeriesRichRelationalModel` | `IDiagramSeries`, `IDiagramSeriesRelationalModel` | Diagram series entity with label, source, color (hex `#RRGGBB`), plus `Id` and `DiagramId` FK |
 | `IDiagramTypeRichRelationalModel` | `IDiagramType`, `IDiagramTypeRelationalModel` | Diagram-type entity with `Name` property plus `Id` |
 
 ## Design Principles
